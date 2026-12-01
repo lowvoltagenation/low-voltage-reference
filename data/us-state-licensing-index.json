@@ -1,0 +1,409 @@
+{
+  "hubUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-requirements-by-state",
+  "signalMarketsUrl": "https://www.lowvoltagenation.com/signal/markets",
+  "jobsDirectoryUrl": "https://www.lowvoltagenation.com/jobs",
+  "updatedAt": "2026-12-01",
+  "stateCount": 50,
+  "states": [
+    {
+      "state": "Alabama",
+      "code": "AL",
+      "slug": "alabama",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-alabama",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/alabama",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/alabama"
+    },
+    {
+      "state": "Alaska",
+      "code": "AK",
+      "slug": "alaska",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-alaska",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/alaska",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/alaska"
+    },
+    {
+      "state": "Arizona",
+      "code": "AZ",
+      "slug": "arizona",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-arizona",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/arizona",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/arizona"
+    },
+    {
+      "state": "Arkansas",
+      "code": "AR",
+      "slug": "arkansas",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-arkansas",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/arkansas",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/arkansas"
+    },
+    {
+      "state": "California",
+      "code": "CA",
+      "slug": "california",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-california",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/california",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/california"
+    },
+    {
+      "state": "Colorado",
+      "code": "CO",
+      "slug": "colorado",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-colorado",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/colorado",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/colorado"
+    },
+    {
+      "state": "Connecticut",
+      "code": "CT",
+      "slug": "connecticut",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-connecticut",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/connecticut",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/connecticut"
+    },
+    {
+      "state": "Delaware",
+      "code": "DE",
+      "slug": "delaware",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-delaware",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/delaware",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/delaware"
+    },
+    {
+      "state": "Florida",
+      "code": "FL",
+      "slug": "florida",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-florida",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/florida",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/florida"
+    },
+    {
+      "state": "Georgia",
+      "code": "GA",
+      "slug": "georgia",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-georgia",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/georgia",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/georgia"
+    },
+    {
+      "state": "Hawaii",
+      "code": "HI",
+      "slug": "hawaii",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-hawaii",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/hawaii",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/hawaii"
+    },
+    {
+      "state": "Idaho",
+      "code": "ID",
+      "slug": "idaho",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-idaho",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/idaho",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/idaho"
+    },
+    {
+      "state": "Illinois",
+      "code": "IL",
+      "slug": "illinois",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-illinois",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/illinois",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/illinois"
+    },
+    {
+      "state": "Indiana",
+      "code": "IN",
+      "slug": "indiana",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-indiana",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/indiana",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/indiana"
+    },
+    {
+      "state": "Iowa",
+      "code": "IA",
+      "slug": "iowa",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-iowa",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/iowa",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/iowa"
+    },
+    {
+      "state": "Kansas",
+      "code": "KS",
+      "slug": "kansas",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-kansas",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/kansas",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/kansas"
+    },
+    {
+      "state": "Kentucky",
+      "code": "KY",
+      "slug": "kentucky",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-kentucky",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/kentucky",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/kentucky"
+    },
+    {
+      "state": "Louisiana",
+      "code": "LA",
+      "slug": "louisiana",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-louisiana",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/louisiana",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/louisiana"
+    },
+    {
+      "state": "Maine",
+      "code": "ME",
+      "slug": "maine",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-maine",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/maine",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/maine"
+    },
+    {
+      "state": "Maryland",
+      "code": "MD",
+      "slug": "maryland",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-maryland",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/maryland",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/maryland"
+    },
+    {
+      "state": "Massachusetts",
+      "code": "MA",
+      "slug": "massachusetts",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-massachusetts",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/massachusetts",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/massachusetts"
+    },
+    {
+      "state": "Michigan",
+      "code": "MI",
+      "slug": "michigan",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-michigan",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/michigan",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/michigan"
+    },
+    {
+      "state": "Minnesota",
+      "code": "MN",
+      "slug": "minnesota",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-minnesota",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/minnesota",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/minnesota"
+    },
+    {
+      "state": "Mississippi",
+      "code": "MS",
+      "slug": "mississippi",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-mississippi",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/mississippi",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/mississippi"
+    },
+    {
+      "state": "Missouri",
+      "code": "MO",
+      "slug": "missouri",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-missouri",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/missouri",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/missouri"
+    },
+    {
+      "state": "Montana",
+      "code": "MT",
+      "slug": "montana",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-montana",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/montana",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/montana"
+    },
+    {
+      "state": "Nebraska",
+      "code": "NE",
+      "slug": "nebraska",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-nebraska",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/nebraska",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/nebraska"
+    },
+    {
+      "state": "Nevada",
+      "code": "NV",
+      "slug": "nevada",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-nevada",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/nevada",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/nevada"
+    },
+    {
+      "state": "New Hampshire",
+      "code": "NH",
+      "slug": "new-hampshire",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-new-hampshire",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/new-hampshire",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/new-hampshire"
+    },
+    {
+      "state": "New Jersey",
+      "code": "NJ",
+      "slug": "new-jersey",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-new-jersey",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/new-jersey",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/new-jersey"
+    },
+    {
+      "state": "New Mexico",
+      "code": "NM",
+      "slug": "new-mexico",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-new-mexico",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/new-mexico",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/new-mexico"
+    },
+    {
+      "state": "New York",
+      "code": "NY",
+      "slug": "new-york",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-new-york",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/new-york",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/new-york"
+    },
+    {
+      "state": "North Carolina",
+      "code": "NC",
+      "slug": "north-carolina",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-north-carolina",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/north-carolina",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/north-carolina"
+    },
+    {
+      "state": "North Dakota",
+      "code": "ND",
+      "slug": "north-dakota",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-north-dakota",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/north-dakota",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/north-dakota"
+    },
+    {
+      "state": "Ohio",
+      "code": "OH",
+      "slug": "ohio",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-ohio",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/ohio",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/ohio"
+    },
+    {
+      "state": "Oklahoma",
+      "code": "OK",
+      "slug": "oklahoma",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-oklahoma",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/oklahoma",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/oklahoma"
+    },
+    {
+      "state": "Oregon",
+      "code": "OR",
+      "slug": "oregon",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-oregon",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/oregon",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/oregon"
+    },
+    {
+      "state": "Pennsylvania",
+      "code": "PA",
+      "slug": "pennsylvania",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-pennsylvania",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/pennsylvania",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/pennsylvania"
+    },
+    {
+      "state": "Rhode Island",
+      "code": "RI",
+      "slug": "rhode-island",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-rhode-island",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/rhode-island",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/rhode-island"
+    },
+    {
+      "state": "South Carolina",
+      "code": "SC",
+      "slug": "south-carolina",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-south-carolina",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/south-carolina",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/south-carolina"
+    },
+    {
+      "state": "South Dakota",
+      "code": "SD",
+      "slug": "south-dakota",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-south-dakota",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/south-dakota",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/south-dakota"
+    },
+    {
+      "state": "Tennessee",
+      "code": "TN",
+      "slug": "tennessee",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-tennessee",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/tennessee",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/tennessee"
+    },
+    {
+      "state": "Texas",
+      "code": "TX",
+      "slug": "texas",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-texas",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/texas",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/texas"
+    },
+    {
+      "state": "Utah",
+      "code": "UT",
+      "slug": "utah",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-utah",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/utah",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/utah"
+    },
+    {
+      "state": "Vermont",
+      "code": "VT",
+      "slug": "vermont",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-vermont",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/vermont",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/vermont"
+    },
+    {
+      "state": "Virginia",
+      "code": "VA",
+      "slug": "virginia",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-virginia",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/virginia",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/virginia"
+    },
+    {
+      "state": "Washington",
+      "code": "WA",
+      "slug": "washington",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-washington",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/washington",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/washington"
+    },
+    {
+      "state": "West Virginia",
+      "code": "WV",
+      "slug": "west-virginia",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-west-virginia",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/west-virginia",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/west-virginia"
+    },
+    {
+      "state": "Wisconsin",
+      "code": "WI",
+      "slug": "wisconsin",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-wisconsin",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/wisconsin",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/wisconsin"
+    },
+    {
+      "state": "Wyoming",
+      "code": "WY",
+      "slug": "wyoming",
+      "licensingGuideUrl": "https://www.lowvoltagenation.com/posts/low-voltage-license-wyoming",
+      "commercialBidsUrl": "https://www.lowvoltagenation.com/signal/markets/wyoming",
+      "jobsHubUrl": "https://www.lowvoltagenation.com/jobs/state/wyoming"
+    }
+  ]
+}

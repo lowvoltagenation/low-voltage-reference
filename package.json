@@ -1,0 +1,34 @@
+{
+  "name": "@lowvoltagenation/low-voltage-reference",
+  "version": "1.0.0",
+  "description": "Open-source NEC Chapter 9 conduit fill, IEEE 802.3 PoE power budget, NFPA 72 fire alarm battery, NEC Table 8 DC voltage drop, TIA-568 fiber loss, and 50-state US low-voltage licensing reference datasets and ESM calculators.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./data/*": "./data/*"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "low-voltage",
+    "nec",
+    "conduit-fill",
+    "nfpa-72",
+    "fire-alarm",
+    "poe",
+    "ieee-802-3bt",
+    "structured-cabling",
+    "fiber-optics",
+    "voltage-drop",
+    "commercial-construction"
+  ],
+  "homepage": "https://www.lowvoltagenation.com/tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lowvoltagenation/low-voltage-reference.git"
+  },
+  "author": "Low Voltage Nation <https://www.lowvoltagenation.com>",
+  "license": "MIT"
+}

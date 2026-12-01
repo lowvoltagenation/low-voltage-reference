@@ -1,0 +1,70 @@
+{
+  "standard": "IEEE 802.3af / 802.3at / 802.3bt",
+  "source": "https://www.lowvoltagenation.com/tools/poe-budget",
+  "updatedAt": "2026-12-01",
+  "standards": {
+    "802.3af": {
+      "name": "PoE (Type 1)",
+      "pseMaxWatts": 15.4,
+      "pdMaxWatts": 12.95,
+      "pairsUsed": 2
+    },
+    "802.3at": {
+      "name": "PoE+ (Type 2)",
+      "pseMaxWatts": 30,
+      "pdMaxWatts": 25.5,
+      "pairsUsed": 2
+    },
+    "802.3bt-type3": {
+      "name": "PoE++ (Type 3)",
+      "pseMaxWatts": 60,
+      "pdMaxWatts": 51,
+      "pairsUsed": 4
+    },
+    "802.3bt-type4": {
+      "name": "PoE++ (Type 4)",
+      "pseMaxWatts": 90,
+      "pdMaxWatts": 71.3,
+      "pairsUsed": 4
+    }
+  },
+  "typicalPdLoadsWatts": {
+    "ip-camera-indoor": {
+      "label": "Indoor Fixed IP Camera",
+      "watts": 10.5
+    },
+    "ip-camera-outdoor-ir": {
+      "label": "Outdoor IR Bullet/Dome Camera",
+      "watts": 22
+    },
+    "ip-camera-ptz-heater": {
+      "label": "PTZ Camera w/ Heater",
+      "watts": 50
+    },
+    "wifi-6e-7-ap": {
+      "label": "Wi-Fi 6E / 7 Access Point",
+      "watts": 25.5
+    },
+    "poe-access-controller": {
+      "label": "PoE Access Controller + Strike",
+      "watts": 24
+    },
+    "voip-phone": {
+      "label": "VoIP Desk Phone",
+      "watts": 7
+    },
+    "ip-intercom": {
+      "label": "IP Video Intercom",
+      "watts": 12.95
+    },
+    "poe-signage": {
+      "label": "PoE Display / Signage",
+      "watts": 51
+    }
+  },
+  "cableLossModel": {
+    "notes": "Approximate worst-case DC dissipation on 24 AWG Cat5e/6 at 100 m is ~14% of PD draw.",
+    "maxRunMeters": 100,
+    "lossFactorAt100m": 0.14
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "standard": "NFPA 72 Section 10.6.7.2",
+  "source": "https://www.lowvoltagenation.com/tools/fire-alarm-battery",
+  "updatedAt": "2026-12-01",
+  "formula": "RequiredAh = ((standbyAmps * standbyHours) + (alarmAmps * (alarmMinutes / 60))) * (1 + safetyFactorPct / 100)",
+  "minimumAgingSafetyFactorPct": 20,
+  "standardSlaBatterySizesAh": [
+    7,
+    8,
+    10,
+    12,
+    18,
+    26,
+    33,
+    40,
+    55,
+    75,
+    100
+  ],
+  "presets": [
+    {
+      "id": "commercial-standard",
+      "label": "Commercial Protected Premises (24h standby + 5m alarm)",
+      "standbyHours": 24,
+      "alarmMinutes": 5,
+      "safetyFactorPct": 20
+    },
+    {
+      "id": "voice-evac",
+      "label": "Emergency Voice/Alarm Communications (24h standby + 15m alarm)",
+      "standbyHours": 24,
+      "alarmMinutes": 15,
+      "safetyFactorPct": 20
+    },
+    {
+      "id": "supervising-station",
+      "label": "Unattended / Supervising Station (60h standby + 5m alarm)",
+      "standbyHours": 60,
+      "alarmMinutes": 5,
+      "safetyFactorPct": 20
+    }
+  ]
+}

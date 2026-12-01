@@ -1,0 +1,269 @@
+{
+  "standard": "NEC Chapter 9, Table 1 & Table 4",
+  "source": "https://www.lowvoltagenation.com/tools/cable-fill",
+  "updatedAt": "2026-12-01",
+  "fillLimitsPercent": {
+    "oneConductor": 53,
+    "twoConductors": 31,
+    "threeOrMoreConductors": 40
+  },
+  "conduits": {
+    "EMT": {
+      "label": "EMT (Electrical Metallic Tubing)",
+      "sizesSqIn": {
+        "1": {
+          "areaSqIn": 0.864,
+          "internalDiameterIn": 1.049
+        },
+        "2": {
+          "areaSqIn": 3.356,
+          "internalDiameterIn": 2.067
+        },
+        "3": {
+          "areaSqIn": 8.688,
+          "internalDiameterIn": 3.356
+        },
+        "4": {
+          "areaSqIn": 14.753,
+          "internalDiameterIn": 4.334
+        },
+        "1/2": {
+          "areaSqIn": 0.304,
+          "internalDiameterIn": 0.622
+        },
+        "3/4": {
+          "areaSqIn": 0.533,
+          "internalDiameterIn": 0.824
+        },
+        "1-1/4": {
+          "areaSqIn": 1.496,
+          "internalDiameterIn": 1.38
+        },
+        "1-1/2": {
+          "areaSqIn": 2.036,
+          "internalDiameterIn": 1.61
+        },
+        "2-1/2": {
+          "areaSqIn": 5.858,
+          "internalDiameterIn": 2.731
+        },
+        "3-1/2": {
+          "areaSqIn": 11.545,
+          "internalDiameterIn": 3.834
+        }
+      }
+    },
+    "IMC": {
+      "label": "IMC (Intermediate Metal Conduit)",
+      "sizesSqIn": {
+        "1": {
+          "areaSqIn": 0.959,
+          "internalDiameterIn": 1.105
+        },
+        "2": {
+          "areaSqIn": 3.63,
+          "internalDiameterIn": 2.15
+        },
+        "3": {
+          "areaSqIn": 7.922,
+          "internalDiameterIn": 3.176
+        },
+        "4": {
+          "areaSqIn": 13.631,
+          "internalDiameterIn": 4.166
+        },
+        "1/2": {
+          "areaSqIn": 0.342,
+          "internalDiameterIn": 0.66
+        },
+        "3/4": {
+          "areaSqIn": 0.586,
+          "internalDiameterIn": 0.864
+        },
+        "1-1/4": {
+          "areaSqIn": 1.647,
+          "internalDiameterIn": 1.448
+        },
+        "1-1/2": {
+          "areaSqIn": 2.225,
+          "internalDiameterIn": 1.683
+        },
+        "2-1/2": {
+          "areaSqIn": 5.135,
+          "internalDiameterIn": 2.557
+        },
+        "3-1/2": {
+          "areaSqIn": 10.584,
+          "internalDiameterIn": 3.671
+        }
+      }
+    },
+    "RMC": {
+      "label": "RMC (Rigid Metal Conduit)",
+      "sizesSqIn": {
+        "1": {
+          "areaSqIn": 0.887,
+          "internalDiameterIn": 1.063
+        },
+        "2": {
+          "areaSqIn": 3.408,
+          "internalDiameterIn": 2.083
+        },
+        "3": {
+          "areaSqIn": 7.499,
+          "internalDiameterIn": 3.09
+        },
+        "4": {
+          "areaSqIn": 12.882,
+          "internalDiameterIn": 4.05
+        },
+        "1/2": {
+          "areaSqIn": 0.314,
+          "internalDiameterIn": 0.632
+        },
+        "3/4": {
+          "areaSqIn": 0.549,
+          "internalDiameterIn": 0.836
+        },
+        "1-1/4": {
+          "areaSqIn": 1.526,
+          "internalDiameterIn": 1.394
+        },
+        "1-1/2": {
+          "areaSqIn": 2.071,
+          "internalDiameterIn": 1.624
+        },
+        "2-1/2": {
+          "areaSqIn": 4.866,
+          "internalDiameterIn": 2.489
+        },
+        "3-1/2": {
+          "areaSqIn": 10.01,
+          "internalDiameterIn": 3.57
+        }
+      }
+    },
+    "PVC40": {
+      "label": "PVC Schedule 40",
+      "sizesSqIn": {
+        "1": {
+          "areaSqIn": 0.832,
+          "internalDiameterIn": 1.029
+        },
+        "2": {
+          "areaSqIn": 3.291,
+          "internalDiameterIn": 2.047
+        },
+        "3": {
+          "areaSqIn": 7.268,
+          "internalDiameterIn": 3.042
+        },
+        "4": {
+          "areaSqIn": 12.554,
+          "internalDiameterIn": 3.998
+        },
+        "1/2": {
+          "areaSqIn": 0.285,
+          "internalDiameterIn": 0.602
+        },
+        "3/4": {
+          "areaSqIn": 0.508,
+          "internalDiameterIn": 0.804
+        },
+        "1-1/4": {
+          "areaSqIn": 1.453,
+          "internalDiameterIn": 1.36
+        },
+        "1-1/2": {
+          "areaSqIn": 1.986,
+          "internalDiameterIn": 1.59
+        },
+        "2-1/2": {
+          "areaSqIn": 4.695,
+          "internalDiameterIn": 2.445
+        },
+        "3-1/2": {
+          "areaSqIn": 9.737,
+          "internalDiameterIn": 3.521
+        }
+      }
+    }
+  },
+  "cables": {
+    "cat5e": {
+      "label": "Cat5e (0.21 in OD)",
+      "areaSqIn": 0.0346,
+      "outerDiameterIn": 0.21
+    },
+    "cat6": {
+      "label": "Cat6 (0.24 in OD)",
+      "areaSqIn": 0.0452,
+      "outerDiameterIn": 0.24
+    },
+    "cat6a": {
+      "label": "Cat6A (0.30 in OD)",
+      "areaSqIn": 0.0707,
+      "outerDiameterIn": 0.3
+    },
+    "fplp-18-2": {
+      "label": "18/2 Fire Alarm FPLP (0.16 in OD)",
+      "areaSqIn": 0.0201,
+      "outerDiameterIn": 0.16
+    },
+    "fplp-16-2": {
+      "label": "16/2 Fire Alarm FPLP (0.19 in OD)",
+      "areaSqIn": 0.0284,
+      "outerDiameterIn": 0.19
+    },
+    "fplp-14-2": {
+      "label": "14/2 Fire Alarm FPLP (0.22 in OD)",
+      "areaSqIn": 0.038,
+      "outerDiameterIn": 0.22
+    },
+    "access-22-4": {
+      "label": "22/4 Shielded Access/Security (0.17 in OD)",
+      "areaSqIn": 0.0227,
+      "outerDiameterIn": 0.17
+    },
+    "access-18-4": {
+      "label": "18/4 Composite Access Control (0.25 in OD)",
+      "areaSqIn": 0.0491,
+      "outerDiameterIn": 0.25
+    },
+    "rg6": {
+      "label": "RG6 Coax (0.27 in OD)",
+      "areaSqIn": 0.0573,
+      "outerDiameterIn": 0.27
+    },
+    "rg11": {
+      "label": "RG11 Coax (0.40 in OD)",
+      "areaSqIn": 0.1257,
+      "outerDiameterIn": 0.4
+    },
+    "fiber-6-indoor": {
+      "label": "6-Strand Indoor Fiber (0.22 in OD)",
+      "areaSqIn": 0.038,
+      "outerDiameterIn": 0.22
+    },
+    "fiber-12-indoor": {
+      "label": "12-Strand Indoor Fiber (0.26 in OD)",
+      "areaSqIn": 0.0531,
+      "outerDiameterIn": 0.26
+    },
+    "thwn2-14": {
+      "label": "THWN-2 #14 AWG",
+      "areaSqIn": 0.0097,
+      "outerDiameterIn": 0.111
+    },
+    "thwn2-12": {
+      "label": "THWN-2 #12 AWG",
+      "areaSqIn": 0.0133,
+      "outerDiameterIn": 0.13
+    },
+    "thwn2-10": {
+      "label": "THWN-2 #10 AWG",
+      "areaSqIn": 0.0211,
+      "outerDiameterIn": 0.164
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "standard": "TIA-568.3-D / ITU-T G.652.D / G.657.A1 / G.651.1",
+  "source": "https://www.lowvoltagenation.com/tools/fiber-loss-budget",
+  "updatedAt": "2026-12-01",
+  "fiberAttenuationDbPerKm": {
+    "os2-g652d": {
+      "label": "OS2 Single-mode (ITU-T G.652.D)",
+      "mode": "singlemode",
+      "wavelengthsNm": {
+        "1310": 0.35,
+        "1490": 0.4,
+        "1550": 0.2,
+        "1625": 0.4
+      }
+    },
+    "os2-g657a1": {
+      "label": "OS2 Bend-Insensitive (ITU-T G.657.A1/A2)",
+      "mode": "singlemode",
+      "wavelengthsNm": {
+        "1310": 0.35,
+        "1490": 0.4,
+        "1550": 0.2,
+        "1625": 0.4
+      }
+    },
+    "om3-om4-g651": {
+      "label": "OM3 / OM4 Multimode (50/125 um, G.651.1)",
+      "mode": "multimode",
+      "wavelengthsNm": {
+        "850": 3,
+        "1300": 1
+      }
+    }
+  },
+  "componentLossDb": {
+    "matedConnectorPairTypical": 0.5,
+    "matedConnectorPairTiaMax": 0.75,
+    "fusionSpliceSinglemode": 0.1,
+    "fusionSpliceMultimode": 0.2,
+    "mechanicalSplice": 0.3
+  },
+  "transceiverChannelBudgetsDb": {
+    "10gbase-lr": {
+      "label": "10GBASE-LR (1310nm SM)",
+      "maxLossDb": 6.2
+    },
+    "10gbase-sr": {
+      "label": "10GBASE-SR (850nm OM3/OM4)",
+      "maxLossDb": 2.6
+    },
+    "1000base-lx": {
+      "label": "1000BASE-LX (1310nm SM)",
+      "maxLossDb": 4.6
+    },
+    "1000base-sx": {
+      "label": "1000BASE-SX (850nm MM)",
+      "maxLossDb": 3.6
+    },
+    "40g-100g-lr4": {
+      "label": "40GBASE-LR4 / 100GBASE-LR4",
+      "maxLossDb": 6.3
+    }
+  }
+}
